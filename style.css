@@ -1,0 +1,24 @@
+body {
+  background: #71c5cf;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+h1 {
+  margin-top: 24px;
+  color: #333;
+  letter-spacing: 2px;
+}
+#gameCanvas {
+  background: #4ec0ca;
+  display: block;
+  margin: 24px auto 0 auto;
+  border: 3px solid #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 32px #0005;
+}
+p {
+  color: #222;
+  font-size: 18px;
+}
